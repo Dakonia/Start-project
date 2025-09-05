@@ -1,0 +1,12 @@
+# Python venv
+venv/
+
+# Node.js модули
+Start-app/node_modules/
+
+# Дополнительно можно игнорировать build из React
+Start-app/build/
+
+
+**/node_modules/
+**/build/

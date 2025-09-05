@@ -1,0 +1,71 @@
+@font-face {
+  font-family: Proxy-reg;
+  src: url(../fonts/proximanova_regular.ttf);
+}
+@font-face {
+  font-family: Proxy-bold;
+  src: url(../fonts/proximanova_bold.otf);
+}
+
+.block-bot img{
+  max-width: 100%;   
+  height: auto;    
+  display: block;
+}
+
+.block-dab {
+  display: flex;
+  /* flex-wrap: wrap; */
+  margin-left: 3.9%;
+  margin-top: 3%;
+  gap: 5%;
+}
+
+.text-bot{
+    font-family: Proxy-bold;
+    color: #F2F2F2;
+    font-size: 26px;
+    margin-left: 3.9%;
+}
+.block-bot{
+    margin-top: 1.5%;
+    display: grid;
+    gap: 20px;
+}
+.block-dab{
+    display: flex;
+    margin-left: 3.9%;
+    margin-top: 3%;
+    gap: 5%;
+}
+.poster-bot{
+  margin-left: 3.9%;
+}
+
+.footer-home {
+  width: 100%;
+  max-width: 100vw;   
+  overflow-x: hidden; 
+}
+
+.footer-home img {
+  width: 100%;   
+  height: auto;  
+  display: block; 
+}
+
+@media (max-width: 1540px){
+  .block-dab{
+    gap: 5px;
+  }
+  .block-dab img{
+    width: 37%;
+    height: auto;
+  }
+  .right-bot-img{
+    width: 62% !important;
+  }
+  .poster-bot{
+    width: 90%;
+  }
+}  

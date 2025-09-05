@@ -1,0 +1,228 @@
+@font-face {
+    font-family: Extra-proxy;
+    src: url(../fonts/proximanova_extrabold.otf);
+}
+@font-face {
+  font-family: Proxy-reg;
+  src: url(../fonts/proximanova_regular.ttf);
+}
+@font-face {
+  font-family: Proxy-bold;
+  src: url(../fonts/proximanova_bold.otf);
+}
+
+.eq-container {
+    position: relative; 
+    width: 100%;
+    height: 910px;
+}
+
+.eq-content {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    background: url('../media/back.svg') center/cover no-repeat;
+}
+
+/* === Контейнер для 3-х блоков === */
+.eq-mid-cont {
+  display: flex;
+  justify-content: space-between; 
+  align-items: stretch;
+  width: 100%;
+  height: 100%;
+  padding: 0 250px;
+}
+
+/* Левый и правый блоки */
+.eq-left-block,
+.eq-right-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 40px;
+  height: 100%;
+  margin-top: 130px;
+}
+
+.eq-left-but,
+.eq-right-but {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Центральный блок */
+.eq-mid-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; 
+  gap: 20px;
+  margin-top: 60px;
+}
+
+/* Заголовки */
+.eq-left-text,
+.eq-mid-text,
+.eq-right-text {
+    color: #fff;
+    font-family: Extra-proxy;
+    font-size: 32px;
+    text-align: center;
+}
+.eq-mid-text {
+    margin-top: 40px;
+}
+
+/* Кнопки */
+.eq-left-but button,
+.eq-right-but button {
+  width: 245px;
+  height: 68px;
+  border-radius: 15px;
+  background-color: #252930;
+  border: none;
+  color: #fff;
+  font-family: Proxy-bold;
+  font-size: 27px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.eq-left-but button.active,
+.eq-right-but button.active {
+  background-color: #812d36;
+}
+
+.eq-accept {
+    position: absolute;
+    bottom: 8%;
+    right: 2%;
+}
+.eq-accept button {
+    width: 201px;
+    height: 60px;
+    background-color: #FF0019;
+    color: #fff;
+    border-radius: 11px;
+    font-size: 28px;
+    font-family: Proxy-bold;
+    border: none;
+}
+
+/* Эквалайзер (центральные слайдеры) */
+.mid-mid {
+  margin-top: 0px;  
+  width: 643px;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  color: #fff;
+  font-family: Proxy-reg;
+  font-size: 20px;
+  border: solid 2px #FF0019;
+  border-radius: 48px;
+  padding: 40px 0;
+}
+
+.slider-block {
+  display: flex;
+  flex-direction: column;
+  width: 560px; /* фикс ширина = ширине слайдера */
+  margin: 0 auto;
+  gap: 8px;
+}
+
+.slider-labels {
+  display: flex;
+  justify-content: space-between; 
+  font-size: 23px;
+  font-weight: 500;
+  color: #F2F2F2;
+  font-family: Proxy-reg;
+  width: 100%;
+}
+
+input[type="range"] {
+  width: 100%; /* занимает всю ширину блока */
+  appearance: none;
+  height: 50px;
+  border-radius: 35px;
+  background: #A0A0A0;
+  outline: none;
+  margin: 0;
+}
+
+/* Кружочек (ползунок) */
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 67px;
+  height: 67px;
+  border-radius: 50%;
+  background: #8B868A;
+  cursor: pointer;
+  border: 4px solid #fff;
+  box-shadow: 0 0 4px rgba(0,0,0,0.2);
+}
+
+input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #4f46e5;
+  cursor: pointer;
+  border: 2px solid #fff;
+  box-shadow: 0 0 4px rgba(0,0,0,0.2);
+}
+@media (max-width: 1540px){
+    .eq-mid-cont{
+        padding:0 150px;
+        padding-top: 50px;
+    }
+    .eq-left-text,
+    .eq-mid-text,
+    .eq-right-text{
+        font-size: 24px;
+    }
+    .eq-left-but button,
+    .eq-right-but button{
+        width: 229px;
+        height: 48px;
+        font-size: 20px;
+    }
+    .mid-mid{
+        width: 543px;
+        height: auto;
+    }
+    .slider-block{
+        width: 420px;
+    }
+    .slider-labels{
+        font-size: 17px;
+    }
+    input[type="range"] {
+        height: 30px;
+    }
+    input[type="range"]::-webkit-slider-thumb{
+        width: 47px;
+        height: 47px;
+    }
+    .eq-mid-text{
+        margin-top: 20px;
+    }
+    .eq-container{
+        height: 810px;
+    }
+    .eq-accept button{
+        width: 180px;
+        height: 50px;
+        font-size: 20px;
+    }
+    .eq-accept{
+        bottom: 4%;
+    }
+    
+}

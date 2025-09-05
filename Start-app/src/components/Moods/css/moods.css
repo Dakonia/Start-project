@@ -1,0 +1,168 @@
+@font-face {
+  font-family: Druk;
+  src: url(../fonts/drukcondensedcyrsuper.otf);
+}
+@font-face {
+  font-family: Proxy-reg;
+  src: url(../fonts/proximanova_regular.ttf);
+}
+@font-face {
+  font-family: Proxy-bold;
+  src: url(../fonts/proximanova_bold.otf);
+}
+
+/* === Основной контейнер и фон === */
+.moods-content {
+  width: 100%;
+  height: 100%;
+  background: url('../media/back.svg') center/cover no-repeat;
+}
+
+.moods-mid-container {
+  position: relative; 
+  width: 100%;
+  height: 910px;
+}
+
+/* === Средний блок с мячом и текстом === */
+.moods-mid-cont {
+  position: absolute;
+  top: 1%;
+  left: 32%;
+  width: 536px;
+  height: 479px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.moods-mid-cont img {
+  width: 100%;
+  height: 100%;
+}
+
+.moods-mid-ball-text {
+  position: absolute;
+  top: 35%;
+  width: 566px;
+  height: 85px;
+  color: #FFFFFF;
+  font-family: Druk;
+  font-size: 84px;
+  letter-spacing: 9px;
+  text-align: center;
+}
+
+/* === Контейнер кнопок === */
+.moods-but-cont {
+  position: absolute;
+  bottom: 25%;
+  left: 15%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px; /* вертикальный gap между рядами */
+  padding: 0; 
+  margin: 0;
+}
+
+.moods-but-top,
+.moods-but-bootom {
+  display: flex;
+  justify-content: flex-start; /* чтобы Safari не сдвигал */
+  gap: 5%;
+  padding: 0;
+  margin: 0;
+}
+
+.moods-but-cont button {
+  border-radius: 16px;
+  background: none;
+  border: 2px solid #535261;
+  width: 323px; /* фиксированная ширина */
+  height: 67px; /* фиксированная высота */
+  text-align: center;
+  color: #FFFFFF; 
+  font-family: Proxy-bold;
+  font-size: 26px; 
+  cursor: pointer;   
+  transition: all 0.3s ease;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box; /* ключ для одинакового рендера */
+}
+
+.moods-but-cont button:hover {
+  border-color: var(--hover-color, #fff);
+  box-shadow: 0 0 15px var(--hover-color, #fff);
+}
+
+/* === Кнопка подтверждения === */
+.accept-but {
+  position: absolute;
+  right: 5%;
+  bottom: 10%;
+}
+
+.accept-but button {
+  background-color: #FF0019;
+  color: #FFFFFF;
+  font-family: Proxy-bold;
+  border: none;
+  cursor: pointer;
+  width: 190px;
+  height: 60px;
+  border-radius: 11px;
+  font-size: 28px;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* === Тестовые цвета === */
+.test {
+  color:#FFDA22;
+  color: #00BFFF;
+  color: #FF9957;
+  color: #FF3300;
+  color: #9932CC;
+  color: #4EE07F;
+  color: #FF007F;
+  color: #373B8F;
+}
+
+/* === Медиа-запросы для адаптива === */
+@media (max-width: 1540px) {
+  .moods-mid-cont {
+    width: 480px;
+    height: 310px;
+    left: 35%;
+    top: 10%;
+  }
+
+  .moods-mid-ball-text {
+    font-size: 64px;
+    width: 480px;
+    height: 60px;
+  }
+
+  .moods-mid-container {
+    height: 810px;
+  }
+
+  .moods-but-top button,
+  .moods-but-bootom button {
+    width: 238px; /* фиксированная ширина в медиа */
+    height: 50px;
+    font-size: 20px;
+  }
+
+  .moods-but-cont {
+    left: 15%;
+  }
+
+  .accept-but button {
+    width: 160px;
+    height: 50px;
+    font-size: 20px;
+  }
+}

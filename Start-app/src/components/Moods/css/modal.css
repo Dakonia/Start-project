@@ -1,0 +1,203 @@
+@font-face {
+    font-family: Extra-proxy;
+    src: url(../fonts/proximanova_extrabold.otf);
+}
+@font-face {
+  font-family: Proxy-reg;
+  src: url(../fonts/proximanova_regular.ttf);
+}
+@font-face {
+  font-family: Proxy-bold;
+  src: url(../fonts/proximanova_bold.otf);
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6); /* затемнение фона */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-window {
+  background: url(../media/back-modal.jpeg) no-repeat center center;
+  background-size: cover;
+  width: 866px;
+  height: 494px;
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+  display: flex;
+}
+.modal-content{
+    position: relative;
+}
+.tittle-modal{
+    font-family: Extra-proxy;
+    color: #FFFFFF;
+    font-size: 32px;
+    margin-top: 17%;
+}
+.tittle-modal2{
+    font-family: Extra-proxy;
+    color: #FFFFFF;
+    font-size: 32px;
+    margin-top: 32%;
+}
+.tittle-modal3{
+    font-family: Extra-proxy;
+    color: #FFFFFF;
+    font-size: 32px;
+    margin-top: 27%;
+}
+.modal-mid-cont{
+    margin-top: 3%;
+    display: flex;
+    align-items: center;
+}
+.modal-mid-cont img{
+    width: 221px;
+    height: 35px;
+}
+.modal-mid-cont-text{
+    font-family: Proxy-bold;
+    color: #FFFFFF;
+    font-size: 24px;
+}
+.modal-text-desc{
+    margin-top: 10%;
+    font-family: Proxy-reg;
+    color: #FFFFFF;
+    font-size: 22px;
+}
+.modal-text-desc2{
+    margin-top: 15%;
+    font-family: Proxy-reg;
+    color: #FFFFFF;
+    font-size: 22px;
+}
+.modal-text-desc3{
+    margin-top: 15%;
+    font-family: Proxy-reg;
+    color: #FFFFFF;
+    font-size: 22px;
+}
+.logo-start{
+    position: absolute;
+    bottom: 15%;
+    right: -48%;
+}
+.modal-block-mood {
+  position: relative;
+  width: 100%;
+  margin-left: 110%;   
+  min-height: 200px;  
+}
+.modal-block-mood-left {
+  position: absolute;
+  bottom: 102%;        
+  left: 0;        
+  display: flex;
+  flex-direction: column;
+  row-gap: 100px;  
+}
+.modal-block-mood-right {
+  position: absolute;
+  bottom: 65%;     
+  left: 30%;   
+  display: flex;
+  flex-direction: column;
+  row-gap: 100px;  
+}
+.modal-block-mood button {
+  width: 218px;
+  height: 46px;
+  font-family: Proxy-bold;
+  color: #fff;
+  font-size: 17px;
+  background: none;
+  border-radius: 8px;
+}
+.block-modal-eq{
+    position: absolute;
+    left: 115%;
+    display: flex;
+    gap: 18%;
+    top: 29%;
+}
+.modal-genre-left,
+.modal-genre-right {
+  display: flex;
+  flex-direction: column;   /* текст сверху, кнопка снизу */
+  align-items: center;      /* центрируем по горизонтали */
+}
+.modal-genre-left .genre-text,
+.modal-genre-right .genre-text {
+  margin-bottom: 15px; /* здесь регулируй сам */
+}
+
+.modal-genre-left button,
+.modal-genre-right button {
+  width: 123px;
+  height: 40px;
+  font-size: 13px;
+  font-family: Proxy-bold;
+  color: #FFFFFF;
+  background-color: #510B13;
+  border-radius: 8px;
+  border: none;
+}
+
+.genre-text {
+  color: #FFFFFF;
+  font-family: Extra-proxy;
+  font-size: 16px;
+}
+.block-modal_lizer{
+    position: absolute;
+    left: 112%;
+    bottom: 20%;
+    display: flex; 
+    flex-direction: column;
+    gap: 35px;  
+}
+.modal-next{
+    position: absolute;
+    bottom: 1%;
+    right: -55%;
+}
+.modal-next2{
+    position: absolute;
+    bottom: -1%;
+    right: -110%;
+}
+.modal-next3{
+    position: absolute;
+    bottom: -1%;
+    right: -80%;
+}
+.modal-back{
+    position: absolute;
+    bottom: -1%;
+    right: -85%; 
+}
+.modal-close{
+    position: absolute;
+    right: -55%;
+    top: 1%;
+}
+.modal-close2{
+    position: absolute;
+    right: -115%;
+    top: -1%;
+}
+.modal-close3{
+    position: absolute;
+    right: -80%;
+    top: -1%;
+}
